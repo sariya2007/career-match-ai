@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CareerMatch AI</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                CM
+            </div>
+
+            <div>
+                <h2>CareerMatch</h2>
+                <span>AI Career Agent</span>
+            </div>
+
+        </div>
+
+
+        <nav class="nav">
+
+            <a href="#" class="nav-item active">
+                <span>⌂</span>
+                Dashboard
+            </a>
+
+            <a href="#profile" class="nav-item">
+                <span>◉</span>
+                My Profile
+            </a>
+
+            <a href="#internships" class="nav-item">
+                <span>▣</span>
+                Internships
+            </a>
+
+            <a href="#skills" class="nav-item">
+                <span>◇</span>
+                Skill Analysis
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="agent-status">
+
+                <div class="status-dot"></div>
+
+                <div>
+                    <strong>AI Agent Online</strong>
+                    <small>Ready to analyze</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="small-label">
+                    AI CAREER ASSISTANT
+                </span>
+
+                <h1>Career Dashboard</h1>
+
+            </div>
+
+            <div class="top-status">
+                ● System Online
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    AI-POWERED CAREER MATCHING
+                </span>
+
+                <h2>
+                    Find your next
+                    <span>career opportunity.</span>
+                </h2>
+
+                <p>
+                    Tell CareerMatch AI about your education,
+                    skills and interests. The AI agent will analyze
+                    your profile and find suitable internship
+                    opportunities.
+                </p>
+
+                <a
+                    href="#profile"
+                    class="hero-button"
+                >
+                    Start Career Analysis →
+                </a>
+
+            </div>
+
+
+            <div class="hero-decoration">
+
+                <div class="circle circle-one"></div>
+
+                <div class="circle circle-two"></div>
+
+                <div class="ai-box">
+                    AI
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATS -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <span>OPPORTUNITIES</span>
+
+                <strong id="opportunityCount">
+                    —
+                </strong>
+
+                <small>
+                    Matching internships
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>BEST MATCH</span>
+
+                <strong id="bestScore">
+                    —
+                </strong>
+
+                <small>
+                    Highest compatibility
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>SKILL GAPS</span>
+
+                <strong id="gapCount">
+                    —
+                </strong>
+
+                <small>
+                    Skills to improve
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>STATUS</span>
+
+                <strong class="green">
+                    READY
+                </strong>
+
+                <small>
+                    AI agent available
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE -->
+
+        <section
+            class="dashboard-grid"
+            id="profile"
+        >
+
+
+            <!-- PROFILE FORM -->
+
+            <div class="panel profile-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            STUDENT PROFILE
+                        </span>
+
+                        <h3>
+                            Tell us about yourself
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <form id="profileForm">
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Education
+                        </label>
+
+                        <input
+                            type="text"
+                            id="education"
+                            placeholder="e.g. Intermediate, BS Computer Science"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Skills
+                        </label>
+
+                        <input
+                            type="text"
+                            id="skills"
+                            placeholder="Python, Pandas, SQL, Git"
+                            required
+                        >
+
+                        <small>
+                            Separate skills with commas
+                        </small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Career Interest
+                        </label>
+
+                        <select
+                            id="interest"
+                            required
+                        >
+
+                            <option value="">
+                                Select your interest
+                            </option>
+
+                            <option value="Data Analysis">
+                                Data Analysis
+                            </option>
+
+                            <option value="Artificial Intelligence">
+                                Artificial Intelligence
+                            </option>
+
+                            <option value="Python Development">
+                                Python Development
+                            </option>
+
+                            <option value="Data Science">
+                                Data Science
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Work Preference
+                        </label>
+
+                        <select
+                            id="preference"
+                            required
+                        >
+
+                            <option value="">
+                                Select preference
+                            </option>
+
+                            <option value="Remote">
+                                Remote
+                            </option>
+
+                            <option value="Karachi">
+                                Karachi
+                            </option>
+
+                            <option value="Any">
+                                Any Location
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="primary-button"
+                        id="analyzeBtn"
+                    >
+                        Analyze My Career
+                    </button>
+
+
+                    <div
+                        id="message"
+                        class="message"
+                    ></div>
+
+
+                </form>
+
+            </div>
+
+
+            <!-- AI INSIGHTS -->
+
+            <div class="panel insight-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            AI INSIGHTS
+                        </span>
+
+                        <h3>
+                            Your career analysis
+                        </h3>
+
+                    </div>
+
+                    <div class="ai-badge">
+                        AI
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="profileSummary"
+                    class="insight-box"
+                >
+
+                    <div class="empty-icon">
+                        ✦
+                    </div>
+
+                    <h4>
+                        Waiting for your profile
+                    </h4>
+
+                    <p>
+                        Submit your information and the
+                        AI agent will analyze your career direction.
+                    </p>
+
+                </div>
+
+
+                <div class="insight-details">
+
+                    <div>
+
+                        <span>
+                            MATCHED SKILLS
+                        </span>
+
+                        <div
+                            id="matchedSkills"
+                            class="skill-list"
+                        >
+                            —
+                        </div>
+
+                    </div>
+
+
+                    <div id="skills">
+
+                        <span>
+                            SKILL GAPS
+                        </span>
+
+                        <div
+                            id="skillGaps"
+                            class="skill-list gap"
+                        >
+                            —
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERNSHIPS -->
+
+        <section
+            class="panel internships-panel"
+            id="internships"
+        >
+
+            <div class="panel-header">
+
+                <div>
+
+                    <span class="panel-label">
+                        OPPORTUNITIES
+                    </span>
+
+                    <h3>
+                        Recommended Internships
+                    </h3>
+
+                </div>
+
+                <span class="result-label">
+                    AI Ranked
+                </span>
+
+            </div>
+
+
+            <div
+                id="internshipList"
+                class="internship-list"
+            >
+
+                <div class="empty-state">
+
+                    <div>
+                        ✦
+                    </div>
+
+                    <h4>
+                        No recommendations yet
+                    </h4>
+
+                    <p>
+                        Complete your profile to discover
+                        suitable internships.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPROVAL -->
+
+        <section class="approval-section">
+
+            <div class="approval-card">
+
+                <div class="approval-icon">
+                    ✓
+                </div>
+
+                <div class="approval-text">
+
+                    <span>
+                        HUMAN-IN-THE-LOOP
+                    </span>
+
+                    <h3>
+                        Review before taking action
+                    </h3>
+
+                    <p>
+                        CareerMatch AI does not automatically
+                        apply for internships. You review the
+                        recommendation and approve it first.
+                    </p>
+
+                </div>
+
+
+                <button
+                    id="approveBtn"
+                    class="approve-button"
+                    disabled
+                >
+                    Approve Recommendation
+                </button>
+
+            </div>
+
+
+            <div
+                id="approvalMessage"
+                class="approval-message"
+            ></div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <span>
+                CareerMatch AI
+            </span>
+
+            <span>
+                LangGraph • Groq • FastAPI
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Data Analyst Intern",
+    "company": "Tech Analytics",
+    "skills": ["Python", "Pandas", "SQL", "Excel"],
+    "location": "Remote",
+    "description": "Work with data analysis and business reports."
+  },
+  {
+    "title": "AI/ML Intern",
+    "company": "AI Solutions",
+    "skills": ["Python", "Machine Learning", "NumPy", "Pandas"],
+    "location": "Remote",
+    "description": "Assist with machine learning and AI projects."
+  },
+  {
+    "title": "Python Developer Intern",
+    "company": "Software Hub",
+    "skills": ["Python", "FastAPI", "Git", "APIs"],
+    "location": "Karachi",
+    "description": "Build backend applications using Python."
+  },
+  {
+    "title": "Data Science Intern",
+    "company": "Data Labs",
+    "skills": ["Python", "Pandas", "NumPy", "Machine Learning"],
+    "location": "Remote",
+    "description": "Analyze datasets and build predictive models."
+  }
+]
